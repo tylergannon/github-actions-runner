@@ -11,7 +11,7 @@ its compatibility minimum and does not need to change for this runner update.
 Install verified releases in GitHub's tool-cache layout during provisioning:
 
 ```sh
-python3 scripts/provision-tools.py --tool-cache CI_ROOT/tools/actions --go 1.27.4 --node 24.22.3
+python3 scripts/provision-tools.py --tool-cache CI_ROOT/tools/actions --go 1.27.4 --node 24.23.0
 ```
 
 For Linux, bind the `github-actions-runner-tools` volume to that directory and

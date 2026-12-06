@@ -1,0 +1,1 @@
+decision: Keep the configured Node 24 release line current by adding Node 24.23.0 in protected stores and prepared shared environments. Retain previous installations and project-owned environments; Go stays at 1.27.4.
